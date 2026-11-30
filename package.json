@@ -1,0 +1,44 @@
+{
+  "name": "ca-labor-code-meal-overtime-paga-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for 2026 California Labor Code payroll & PAGA audits: §510 daily (>8h/12h), anti-pyramiding weekly (>40h) & 7th-day overtime, Ferra v. Loews & Alvarado v. Dart Regular Rate of Pay, §226.7/§512 Donohue exact-minute meal/rest premiums (UPS 2/day cap), §203 waiting-time, §226(e) wage statement penalties, AB 2288 / SB 92 PAGA reform bands (15%/30% cure caps, 65/35 split), and 2026 CA minimum wage & exempt salary thresholds.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./engine": "./src/engine.mjs",
+    "./csv": "./src/csv.mjs",
+    "./presets": "./src/presets.mjs",
+    "./formatters": "./src/formatters.mjs"
+  },
+  "bin": {
+    "ca-wage-audit": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "california-labor-code",
+    "paga",
+    "overtime",
+    "meal-break",
+    "ferra-v-loews",
+    "alvarado-v-dart",
+    "payroll",
+    "hr-compliance",
+    "cli",
+    "nodejs",
+    "local-first",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://cawage.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/ca-labor-code-meal-overtime-paga-cli.git"
+  }
+}

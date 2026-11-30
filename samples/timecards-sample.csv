@@ -1,0 +1,16 @@
+id,employee,role,date,clock_in,meal1_out,meal1_in,meal2_out,meal2_in,clock_out,base_rate,flat_bonus,bonus,meal1_waived,meal2_waived,rest_breaks,paid_meal_premium,paid_rest_premium,separated_days
+sh-101,Maria Elena Morales,Shift Lead,2026-03-01,08:00,13:18,13:48,,,17:00,22.00,150.00,120.00,false,false,2,22.00,0.00,0
+sh-102,Maria Elena Morales,Shift Lead,2026-03-02,08:00,12:30,13:00,,,16:30,22.00,0.00,0.00,false,false,2,0.00,0.00,0
+sh-103,Maria Elena Morales,Shift Lead,2026-03-03,08:00,12:30,13:00,,,16:30,22.00,0.00,0.00,false,false,2,0.00,0.00,0
+sh-104,Maria Elena Morales,Shift Lead,2026-03-04,08:00,12:30,13:00,,,16:30,22.00,0.00,0.00,false,false,2,0.00,0.00,0
+sh-105,Maria Elena Morales,Shift Lead,2026-03-05,08:00,12:30,13:00,,,16:30,22.00,0.00,0.00,false,false,2,0.00,0.00,0
+sh-106,Maria Elena Morales,Shift Lead,2026-03-06,08:00,12:45,13:09,,,17:00,22.00,0.00,0.00,false,false,1,0.00,0.00,0
+sh-107,Maria Elena Morales,Shift Lead,2026-03-07,07:00,11:30,12:00,,,17:00,22.00,0.00,0.00,false,false,2,0.00,0.00,0
+sh-108,Carlos Ramirez,Line Cook,2026-03-02,07:00,11:30,12:00,,,20:00,20.50,100.00,0.00,false,false,2,0.00,0.00,30
+sh-109,Carlos Ramirez,Line Cook,2026-03-03,08:00,12:30,13:00,,,17:00,20.50,0.00,0.00,false,false,2,0.00,0.00,30
+sh-110,Carlos Ramirez,Line Cook,2026-03-04,08:00,12:30,13:00,,,17:00,20.50,0.00,0.00,false,false,2,0.00,0.00,30
+sh-111,Chloe Nguyen,Counter Crew,2026-03-03,11:00,,,,,17:30,19.25,0.00,0.00,true,false,1,0.00,0.00,18
+sh-112,Chloe Nguyen,Counter Crew,2026-03-04,11:00,,,,,16:45,19.25,0.00,0.00,true,false,1,0.00,0.00,18
+sh-113,Devon Brooks,Prep Lead,2026-03-02,06:00,10:30,11:00,,,17:30,21.50,0.00,80.00,false,true,3,0.00,0.00,0
+sh-114,Devon Brooks,Prep Lead,2026-03-03,06:00,10:30,11:00,,,14:30,21.50,0.00,0.00,false,false,2,0.00,0.00,0
+sh-115,Priya Patel,Catering Coordinator,2026-03-05,09:00,13:30,14:00,,,18:30,23.00,0.00,150.00,false,false,1,0.00,23.00,0
